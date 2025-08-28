@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TastyHub</title>
+  <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- FontAwesome for social icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+   <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light px-4 px-md-5">
+  <div class="container">
+    <!-- Left side brand -->
+    <a class="navbar-brand" href="#">TastyHub</a>
+
+    <!-- Toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <!-- Right side menu -->
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a href="#" class="nav-link fw-bold text-warning" data-bs-toggle="modal" data-bs-target="#loginModal">
+  Login
+</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Login Popup Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow-lg">
+      
+      <!-- Modal Header -->
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold" id="loginModalLabel">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body px-4">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label fw-semibold">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter your password" required>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="rememberMe">
+              <label class="form-check-label" for="rememberMe">Remember me</label>
+            </div>
+            <a href="#" class="text-decoration-none small">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-warning w-100 fw-bold">Login</button>
+        </form>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="modal-footer border-0 justify-content-center">
+        <p class="mb-0">Don’t have an account? 
+          <a href="#" class="fw-bold text-decoration-none">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Hero / Home Section -->
+<section class="home-section container-fluid homepage1">
+  <div class="home-img bg-warning py-5">
+    <div class="row align-items-center flex-column-reverse flex-md-row">
+      
+      <!-- Left (yellow curve or image) -->
+      <div class="col-md-6 position-relative">
+        <div class="bg-warning position-absolute top-0 start-0 h-100 w-100"
+             style="clip-path: ellipse(75% 100% at 0% 50%); z-index:-1;">
+        </div>
+        <!-- You can also add an image here if needed -->
+        <!-- <img src="your-image.jpg" class="img-fluid" alt="Decorative"> -->
+      </div>
+
+      <!-- Right (text content) -->
+      <div class="home-title col-md-6 px-4 px-md-5 text-md-start text-center mb-4 mb-md-0 move-down">
+  <h2 class="fw-bold fs-3 fs-md-1">
+    The Spectacle <br class="d-sm-none">
+    Before Us <br> Was Indeed Sublime.
+  </h2>
+  <p  class="text-muted mt-3 d-none d-md-flex">
+    Apparently, we had reached a great height in the atmosphere, 
+    for the sky was a dead black, and which lifts the horizon 
+    of the sea to the level of the spectator on a hillside.
+  </p>
+  <div class="mt-4 d-flex flex-column flex-sm-row gap-2 gap-sm-3 justify-content-md-start justify-content-center">
+    <a href="#" id="oder-btn" class="btn btn-warning fw-bold px-4 ">ORDER ONLINE</a>
+    <a href="#" id="oder-btn2" class="btn btn-outline-warning fw-bold px-4">OUR LOCATION</a>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- menu -->
+<div class="container-fluid">
+<!-- Menu Section -->
+<section class="container py-5">
+  <div class="text-center mb-5">
+    <h5 class="text-muted">Menu</h5>
+    <h2 class="fw-bold">Taste Our Foods & Enjoy</h2>
+  </div>
+
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-sm-6 col-lg-3">
+      <div class="menu-card position-relative overflow-hidden rounded">
+        <img src="/imge/chiken for menu.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Spaghetti">
+        <div class="overlay-text">
+          <h5 class="fw-bold">SPICY CHICKEN SPAGHETTI</h5>
+          <p>Served with green chillies</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-sm-6 col-lg-3">
+      <div class="menu-card position-relative overflow-hidden rounded">
+        <img src="/imge/CHICKEN SANDWICH menu.avif"img-fluid w-100 h-100 object-fit-cover" alt="Sandwich">
+        <div class="overlay-text">
+          <h5 class="fw-bold">CHICKEN SANDWICH</h5>
+          <p>Stuffed with mozzarella</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-sm-6 col-lg-3">
+      <div class="menu-card position-relative overflow-hidden rounded">
+        <img src="/imge/FRESH JUICE menu.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Juice">
+        <div class="overlay-text">
+          <h5 class="fw-bold">FRESH JUICE</h5>
+          <p>Tomato & Carrot Blend</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-sm-6 col-lg-3">
+      <div class="menu-card position-relative overflow-hidden rounded">
+        <img src="/imge/milk shake menu.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Shake">
+        <div class="overlay-text">
+          <h5 class="fw-bold">CHOCO SHAKE</h5>
+          <p>Chocolate & Vanilla Mix</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+ <!-- Breakfast Menu Section icon -->
+<section class="container py-5">
+  <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active fw-bold" id="breakfast-tab" data-bs-toggle="tab" data-bs-target="#breakfast" type="button" role="tab" aria-controls="breakfast" aria-selected="true">
+        <i class="bi bi-cup-fill"></i> Breakfast
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link fw-bold" id="lunch-tab" data-bs-toggle="tab" data-bs-target="#lunch" type="button" role="tab" aria-controls="lunch" aria-selected="false" >
+        Lunch
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link fw-bold" id="dinner-tab" data-bs-toggle="tab" data-bs-target="#dinner" type="button" role="tab" aria-controls="dinner" aria-selected="false" >
+        Dinner
+      </button>
+    </li>
+  </ul>
+  <!-- menu para -->
+   <section class="container py-5" style="background: #f8fafc;">
+  <div class="row text-secondary" style="font-family: 'Courier New', Courier, monospace; font-size: 0.95rem;">
+
+    <!-- Column 1 -->
+    <div class="col-md-4 pe-4 border-end border-2 border-primary-subtle">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <h6 class="fw-bold text-dark mb-0">BREAKFAST BOWL</h6>
+        <span class="text-danger fw-bold">$8.50</span>
+      </div>
+      <p>
+        Black Bean Cake, Greens, Tomato & Avocado Pico drizzled with Lime Cream (Add egg $1)
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">EGG SANDWICH</h6>
+        <span class="text-danger fw-bold">$7.50</span>
+      </div>
+      <p>
+        Everything Bagel with Cream Cheese, Bacon, Tomato, Red Onion, Basil Pesto, Arugula
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">BREAKFAST BURRITO</h6>
+        <span class="text-danger fw-bold">$9.50</span>
+      </div>
+      <p>
+        Three Scrambled Eggs, Cheddar, our Housemade Black Bean Cake, Avocado, Pico, & Lime Cream
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="col-md-4 px-4 border-end border-2 border-primary-subtle">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <h6 class="fw-bold text-dark mb-0">VEGGIE JAMMIE</h6>
+        <span class="text-danger fw-bold">$5.50</span>
+      </div>
+      <p>
+        Everything Bagel with our Homemade Tofu Herb Spread, Cucumber Tomato, Red Onion, & Arugula
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">BAGEL WITH CREAM CHEESE</h6>
+        <span class="text-danger fw-bold">$6.00</span>
+      </div>
+      <p>
+        Plain, Cranberry, or Everything
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">BREAKFAST PASTRIES</h6>
+        <span class="text-danger fw-bold">$9.00</span>
+      </div>
+      <p>
+        Three Scrambled Eggs, Cheddar, our Housemade Black Bean Cake, Avocado, Pico, & Lime Cream
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">FRIED EGG</h6>
+        <span class="text-danger fw-bold">$9.50</span>
+      </div>
+      <p>
+        Three Fried Eggs, house hot sauce, local cheddar mac, lettuce, pickle & onion on a sesame roll
+      </p>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="col-md-4 ps-4">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <h6 class="fw-bold text-dark mb-0">SMOKED SALMON BAGEL</h6>
+        <span class="text-danger fw-bold">$9.50</span>
+      </div>
+      <p>
+        Smoked Salmon, Capers, House Pickled Red Onions, & Cream Cheese served on a Toasted Bagel
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">BREAKFAST JAMMIE</h6>
+        <span class="text-danger fw-bold">$6.50</span>
+      </div>
+      <p>
+        Everything Bagel with Cream Cheese, Bacon, Tomato, Red Onion, Basil Pesto, Arugula
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">AVOCADO TOAST</h6>
+        <span class="text-danger fw-bold">$7.50</span>
+      </div>
+      <p>
+        Crushed Avocado topped with MV Sea Salt on Toasted Multigrain
+      </p>
+
+      <div class="d-flex justify-content-between align-items-start mb-2 mt-4">
+        <h6 class="fw-bold text-dark mb-0">AVOCADO TOAST</h6>
+        <span class="text-danger fw-bold">$6.50</span>
+      </div>
+      <p>
+        Crushed Avocado topped with MV Sea Salt on Toasted Multigrain
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+  
+<!-- Delivery Promo Section -->
+<section class="bg-dark text-white py-5">
+  <div class="container d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
+    <img src="/imge/fresnch frides.png" alt="Fries" class="img-fluid rounded shadow-lg animate-fade-in" style="max-width: 200px;">
+
+    <div>
+      <p class="text-warning mb-2 fw-bold">Hungry?</p>
+      <h3 class="fw-semibold">We will home deliver!</h3>
+      <button class="btn btn-warning mt-3 fw-bold px-4 animate-pulse">MAKE AN ORDER</button>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- event  -->
+ <section class="container py-5 text-center" style="background: #f8fafc; font-family: 'Courier New', Courier, monospace;">
+  <div class="mb-5">
+    <p class="text-uppercase text-secondary mb-2" style="letter-spacing: 2px;">Catering</p>
+    <h2 class="fw-bold mb-3" style="font-family: Georgia, serif;">We Manage Your Events</h2>
+    <p class="text-secondary mx-auto" style="max-width: 700px; font-size: 1rem; line-height: 1.5;">
+      Allow our Chef to deliver the perfect private dinner or cocktail party experience in your home; or let us simply add a little extra flavor to your next office meeting, boat trip, or beach picnic. By partnering with our sibling location Rosewater Wine & Spirits, we can offer a full array of bar services and beverage selections. Email us to learn more.
+    </p>
+  </div>
+
+  <div class="row justify-content-center align-items-center bg-white shadow rounded p-4" style="max-width: 900px; margin: 0 auto;">
+    <div class="col-md-5 text-start">
+      <img src="/imge/kunafa.jpeg" alt="Pancakes with syrup" class="img-fluid rounded" />
+    </div>
+    <div class="col-md-7">
+      <p class="text-secondary mb-4" style="font-weight: 600; font-size: 1.1rem;">
+        We Cater in Weddings,<br />
+        Corporate Functions<br />
+        and Events
+      </p>
+      <button class="btn btn-warning px-4 py-2 fw-bold" style="font-family: 'Courier New', Courier, monospace; letter-spacing: 1px;">
+        HIRE US NOW
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- event photos -->
+
+<section class="container py-3" style="background: #f8fafc;">
+  <div class="row g-2">
+    <!-- Left side: 2 equal halves -->
+    <div class="col-md-6">
+      <div class="row g-2">
+        <div class="col-12">
+          <img src="/imge/event image 9.jpeg.jpg" 
+               alt="Main Event Top" 
+               class="img-fluid rounded w-100 object-fit-cover" 
+               style="height: 200px;" />
+        </div>
+        <div class="col-12">
+          <img src="/imge/event image 10.jpeg.jpg" 
+               alt="Main Event Bottom" 
+               class="img-fluid rounded w-100 object-fit-cover" 
+               style="height: 200px;" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Right side: 6 small images evenly -->
+    <div class="col-md-6">
+      <div class="row g-2">
+        <div class="col-6">
+          <img src="/imge/event image 3.jpeg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+        <div class="col-6">
+          <img src="/imge/event image 4.jpeg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+        <div class="col-6">
+          <img src="/imge/event image 5.jpeg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+        <div class="col-6">
+          <img src="/imge/event image 6.jpeg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+        <div class="col-6">
+          <img src="/imge/event image 7.jpeg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+        <div class="col-6">
+          <img src="/imge/event image 8.jpg" class="img-fluid rounded w-100 object-fit-cover" style="height: 130px;" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- about us -->
+ <section class="container py-5">
+  <div class="row align-items-center">
+    <!-- Text Content on Left -->
+    <div class="col-lg-6">
+      <h5 class="text-muted">About Us</h5>
+      <h2 class="fw-bold">Who Are We?</h2>
+      <p class="text-muted">
+        We are a chain of theme restaurant founded in 1971 in London. In 1979, the cafe began covering its walls with rock and roll memorabilia, a tradition which expanded to others in the chain.
+      </p>
+      <button class="btn btn-warning px-4">LEARN MORE</button>
+      <!-- Team members below (example placeholders) -->
+      <div class="d-flex flex-wrap gap-3 mt-4">
+        <!-- Replace each with your actual team member details -->
+        <div class="text-center">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Gordon Ramsey" class="rounded-circle" style="width: 100px; height: 100px;">
+          <h6 class="mt-2">Sophia</h6>
+          <small class="text-muted">Owner & Founder</small>
+        </div>
+        <div class="text-center">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Gordon Ramsey" class="rounded-circle" style="width: 100px; height: 100px;">
+          <h6 class="mt-2">James</h6>
+          <small class="text-muted">Owner & Founder</small>
+        </div>
+        <div class="text-center">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Gordon Ramsey" class="rounded-circle" style="width: 100px; height: 100px;">
+          <h6 class="mt-2">William</h6>
+          <small class="text-muted">Owner & Founder</small>
+        </div>
+        <!-- Add more as needed -->
+      </div>
+    </div>
+
+    <!-- Image on Right -->
+    <div class="col-lg-6 position-relative">
+      <div class="image-bg-shape position-absolute d-none d-md-flex"></div>
+      <img src="/imge/soup-png-.png" alt="Soup bowl" class="img-fluid rounded shadow" style="position: relative; z-index: 1; max-width: 400px;">
+    </div>
+  </div>
+</section>
+
+
+<!-- contact us -->
+ <section class="py-5" style="background: #f7f9fc; position: relative; overflow: hidden;">
+  <!-- Leafy background left -->
+  <img src="/imge/carbage 2.png " alt="Leafy background" 
+       style="position: absolute; top: 0; left: 0; height: 100%; object-fit: cover; width: 300px; z-index: 0;">
+
+  <div class="container position-relative" style="z-index: 1;">
+    <div class="text-center mb-5">
+      <p class="text-muted mb-1" style="font-family: monospace; font-weight: 600;">Location & Timing</p>
+      <h2 class="fw-bold">Contact with us</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <!-- Address card -->
+      <div class="col-md-4">
+        <div class="bg-white rounded shadow p-4 h-100">
+          <p style="font-family: monospace; color: #ff6b61;">
+            <span class="me-2">📍</span>
+            Av. Paz Soldán 290, San Isidro, Lima 27 - Peru
+          </p>
+          <p style="font-family: monospace; color: #ff6b61;">
+            <span class="me-2">📞</span>
+            +511 442-2777
+          </p>
+          <p style="font-family: monospace; color: #ff6b61;">
+            <span class="me-2">✉️</span>
+            mail@restaurantpro.com
+          </p>
+        </div>
+      </div>
+      <!-- Hours card -->
+      <div class="col-md-4">
+        <div class="bg-white rounded shadow p-4 h-100">
+          <p style="font-family: monospace; font-weight: 700; color: #ff6b61;">Hours of service</p>
+          <p style="font-family: monospace;">
+            Monday to Saturday<br>
+            1:00 pm - 3:00 pm and 7:00 pm - 11:00 pm<br><br>
+            Sunday<br>
+            12:30 pm - 3:30 pm
+          </p>
+        </div>
+      </div>
+      <!-- Telephone support card -->
+      <div class="col-md-4">
+        <div class="bg-white rounded shadow p-4 h-100 position-relative">
+          <p style="font-family: monospace; font-weight: 700; color: #5a6470;">Telephone support:</p>
+          <p style="font-family: monospace;">Monday to Saturday from 9:00 am to 9:00 pm</p>
+          <button class="btn btn-danger text-uppercase fw-bold mt-3 px-4">Make a reservation</button>
+          <!-- Small soup image top right -->
+          <img src="/imge/soup-png-.png" alt="Soup" 
+               style="position: absolute; top: 10px; right: 10px; width: 80px; height: auto; border-radius: 8px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- your deteils -->
+ <section class="py-5" style="background: #f7f9fc;">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Feel free to drop us a line!</h2>
+      <p class="text-muted" style="font-family: monospace; max-width: 600px; margin: 0 auto;">
+        Let's talk if you have any query or suggestion. We are open to learn from you.<br>
+        So don't hesitate to reach us anytime.
+      </p>
+    </div>
+
+    <form class="row g-3">
+      <!-- Left column -->
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Your Name" style="font-family: monospace;">
+        <input type="text" class="form-control mt-3" placeholder="Subject" style="font-family: monospace;">
+        <input type="email" class="form-control mt-3" placeholder="Email Address" style="font-family: monospace;">
+        <div class="form-check mt-3">
+          <input class="form-check-input" type="checkbox" id="sendCopy">
+          <label class="form-check-label fw-semibold" for="sendCopy">Send me a copy</label>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="col-md-6 d-flex flex-column">
+        <textarea rows="7" class="form-control mb-3" placeholder="Type your message here" style="font-family: monospace;"></textarea>
+        <button type="submit" class="btn btn-dark text-uppercase fw-bold align-self-start px-4">Give us a shot</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+
+<!-- footer -->
+ 
+ <!-- <section class="testimonial-section position-relative">
+    <div class="container">
+      <div class="stars" data-aos="fade-up" data-aos-duration="1000">
+        <i class="fas fa-quote-left"></i><br/>
+        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i>
+      </div> -->
+
+      <!-- <p class="testimonial-text" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="300">
+        Restaurant & Cafe, we aim at promoting the foodstuff industry through the branches , we establish and through the new dishes. and integrate between different cultures, by merging different Oriental and its western recipes
+      </p>
+
+      <div class="author" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="600">
+        -Lily Rose
+      </div>
+    </div> -->
+
+    <!-- Pizza image on right -->
+    <img
+      src="/imge/pizza-png.png"
+      alt="Pizza"
+      class="testimonial-pizza"
+      data-aos="fade-left"
+      data-aos-duration="1000"
+      data-aos-delay="400"
+    />
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row align-items-start">
+        <!-- Left column -->
+        <div class="col-md-4 mb-4 mb-md-0 text-md-start text-center">
+          <img src="/imge/pizza-png.png" alt="Fork with Pasta" class="footer-img">
+          <div class="footer-logo mt-2"><span class="logo-highlight">Restaurant</span></div>
+          <p class="mt-3">Want To Taste Our Food?</p>
+          <button class="btn footer-btn">ORDER ONLINE</button>
+        </div>
+
+        <!-- Middle column -->
+        <div class="col-md-4 mb-4 mb-md-0 footer-links text-md-start text-center">
+          <h5>ABOUT</h5>
+          <a href="#">About</a>
+          <a href="#">Services</a>
+          <a href="#">Careers</a>
+          <a href="#">Hire Us</a>
+        </div>
+
+        <!-- Right column -->
+        <div class="col-md-4 footer-links text-md-start text-center">
+          <h5>RESOURCES</h5>
+          <a href="#">Terms</a>
+          <a href="#">Help</a>
+          <a href="#">Privacy</a>
+          <div class="d-flex mt-3 social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-google-plus-g"></i>
+            <i class="fab fa-tripadvisor"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scroll To Top Button -->
+  <button class="scroll-top-btn" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+</div>  
+</div>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
